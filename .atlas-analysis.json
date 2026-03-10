@@ -1,0 +1,159 @@
+{
+  "projectType": "saas",
+  "projectName": "Gitea",
+  "projectDescription": "Self-hosted Git service with built-in code review, CI/CD, and package registry",
+  "theme": "aspen",
+  "primaryColor": "#74ac54",
+  "lightColor": "#343434",
+  "darkColor": "#a3c694",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/repositories",
+              "features/issues",
+              "features/pull-requests",
+              "features/actions",
+              "features/packages",
+              "features/wiki"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "admin/configuration",
+              "admin/authentication",
+              "admin/database",
+              "admin/backup-restore",
+              "admin/command-line"
+            ]
+          },
+          {
+            "group": "User Management",
+            "pages": [
+              "users/organizations",
+              "users/teams",
+              "users/permissions"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/webhooks",
+              "integrations/oauth2",
+              "integrations/migrations"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Repositories",
+            "pages": [
+              "api/repositories",
+              "api/commits",
+              "api/branches"
+            ]
+          },
+          {
+            "group": "Issues & Pull Requests",
+            "pages": [
+              "api/issues",
+              "api/pull-requests",
+              "api/comments"
+            ]
+          },
+          {
+            "group": "Organizations & Teams",
+            "pages": [
+              "api/organizations",
+              "api/teams"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api/users"
+            ]
+          },
+          {
+            "group": "Actions & Packages",
+            "pages": [
+              "api/actions",
+              "api/packages"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/building",
+              "development/testing"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture",
+              "development/database",
+              "development/frontend"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Git hosting and repository management",
+    "Issue tracking and project management",
+    "Pull requests and code review",
+    "CI/CD with Gitea Actions",
+    "Package registry (Docker, npm, Maven, etc.)",
+    "Wiki and documentation",
+    "User and organization management",
+    "OAuth2 provider",
+    "Webhooks and integrations",
+    "Self-hosted and lightweight"
+  ],
+  "publicApiSurface": [
+    "GET /api/v1/repos",
+    "POST /api/v1/repos",
+    "GET /api/v1/users",
+    "GET /api/v1/orgs",
+    "POST /api/v1/repos/{owner}/{repo}/issues",
+    "POST /api/v1/repos/{owner}/{repo}/pulls",
+    "GET /api/v1/repos/{owner}/{repo}/commits",
+    "POST /api/v1/repos/{owner}/{repo}/hooks",
+    "gitea web",
+    "gitea admin",
+    "gitea doctor",
+    "gitea dump",
+    "gitea migrate"
+  ]
+}
